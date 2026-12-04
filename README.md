@@ -3,6 +3,15 @@
 Which Brazilian customer states account for the most late deliveries, and which
 have high late-delivery rates given their order volume?
 
+
+## Dashboard
+
+![Delivery performance by state](delivery-overview.png)
+
+![Late orders by product category](category-analysis.png)
+
+
+
 ## Run the analysis
 
 1. Download the original [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
